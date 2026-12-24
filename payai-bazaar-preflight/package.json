@@ -1,0 +1,24 @@
+{
+  "name": "payai-bazaar-preflight",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Read-only preflight validator for x402 v1 and v2 HTTP 402 responses and PayAI Bazaar listings.",
+  "bin": {
+    "payai-bazaar-preflight": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT",
+  "files": [
+    "cli.mjs",
+    "lib.mjs",
+    "SKILL.md",
+    "README.md",
+    "clawhub.yaml",
+    "examples"
+  ]
+}

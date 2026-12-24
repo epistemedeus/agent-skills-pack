@@ -1,0 +1,17 @@
+name: payai-bazaar-preflight
+version: 1.0.0
+summary: Read-only preflight for x402 v1 and v2 HTTP 402 responses and PayAI Bazaar listings. Validates extensions.bazaar and outputSchema.input discovery, Base USDC asset, network, and payTo integrity, the https card buy_url fallback, a USDC spend cap, and stale catalog quotes against the live quote.
+entrypoint: cli.mjs
+skill: SKILL.md
+runtime: node>=22
+license: MIT
+dependencies: []
+tags:
+  - x402
+  - payai
+  - bazaar
+  - http-402
+  - base
+  - usdc
+  - preflight
+  - agent-skills

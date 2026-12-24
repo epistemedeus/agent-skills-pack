@@ -1,0 +1,17 @@
+name: mcp-client-compat
+version: 1.0.0
+summary: Checks an MCP server (live Streamable HTTP endpoint or offline JSON fixture) against Claude Connectors, ChatGPT Apps, Cursor, and Cline client rules in one command, with a per-client compatibility matrix and fixes.
+entrypoint: cli.mjs
+skill: SKILL.md
+runtime: node>=22
+dependencies: []
+tags:
+  - mcp
+  - agent-skill
+  - claude
+  - chatgpt
+  - cursor
+  - cline
+  - compatibility
+  - preflight
+license: MIT

@@ -1,0 +1,15 @@
+name: harbor-task-lint
+version: 1.0.0
+summary: Validate Harbor 1.4 task directories (task.toml, instruction.md, Dockerfile isolation, solution, verifier, reward.txt output) before HUD DataVendor submission.
+entrypoint: cli.mjs
+skill: SKILL.md
+runtime: node>=22
+license: MIT
+dependencies: []
+tags:
+  - harbor
+  - datavendor
+  - task-lint
+  - verifier
+  - anti-reward-hacking
+  - agent-skills

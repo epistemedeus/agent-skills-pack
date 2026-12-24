@@ -1,0 +1,31 @@
+{
+  "name": "harbor-task-lint",
+  "version": "1.0.0",
+  "description": "Validate Harbor 1.4 task directories (task.toml, instruction.md, solution, isolated verifier, reward output) before HUD DataVendor submission.",
+  "type": "module",
+  "bin": {
+    "harbor-task-lint": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT",
+  "keywords": [
+    "harbor",
+    "datavendor",
+    "task-lint",
+    "verifier",
+    "agent-skills"
+  ],
+  "files": [
+    "cli.mjs",
+    "lib.mjs",
+    "SKILL.md",
+    "README.md",
+    "clawhub.yaml",
+    "LICENSE"
+  ]
+}

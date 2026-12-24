@@ -1,0 +1,118 @@
+{
+  "v1": {
+    "x402Version": 1,
+    "error": "Payment Required",
+    "accepts": [
+      {
+        "scheme": "exact",
+        "network": "base",
+        "maxAmountRequired": "50000",
+        "resource": "https://api.example.com/paid",
+        "description": "Paid report",
+        "mimeType": "application/json",
+        "payTo": "0x8904dF3DE6DFEe6a7C8cc38619d2f17806213Cee",
+        "maxTimeoutSeconds": 60,
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "extra": {
+          "name": "USD Coin",
+          "version": "2"
+        },
+        "outputSchema": {
+          "input": {
+            "type": "http",
+            "method": "GET",
+            "queryParams": {
+              "format": "json"
+            }
+          },
+          "output": {
+            "type": "json"
+          }
+        }
+      }
+    ],
+    "stripe_options": {
+      "buy_url": "https://buy.stripe.com/7sY00keoqbLN899282eZ20F",
+      "currency": "USD",
+      "label": "Pay by card via Stripe Checkout"
+    }
+  },
+  "v2": {
+    "x402Version": 2,
+    "error": "Payment Required",
+    "resource": {
+      "url": "https://api.example.com/paid",
+      "description": "Paid report",
+      "mimeType": "application/json"
+    },
+    "accepts": [
+      {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "amount": "50000",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x8904dF3DE6DFEe6a7C8cc38619d2f17806213Cee",
+        "maxTimeoutSeconds": 60,
+        "extra": {
+          "name": "USD Coin",
+          "version": "2"
+        }
+      }
+    ],
+    "extensions": {
+      "bazaar": {
+        "info": {
+          "input": {
+            "type": "http",
+            "method": "GET",
+            "queryParams": {
+              "format": "json"
+            }
+          },
+          "output": {
+            "type": "json",
+            "example": {
+              "ok": true
+            }
+          }
+        },
+        "schema": {
+          "$schema": "https://json-schema.org/draft/2020-12/schema",
+          "type": "object",
+          "properties": {
+            "input": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "const": "http"
+                },
+                "method": {
+                  "type": "string",
+                  "enum": [
+                    "GET"
+                  ]
+                }
+              },
+              "required": [
+                "type",
+                "method"
+              ]
+            },
+            "output": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "required": [
+            "input"
+          ]
+        }
+      }
+    }
+  }
+}

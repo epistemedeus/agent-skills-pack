@@ -1,0 +1,84 @@
+{
+  "items": [
+    {
+      "id": "gem-low-subs",
+      "slug": "gem-low-subs",
+      "title": "Small field exact solver",
+      "url": "/bounty/gem-low-subs",
+      "potUsd": "40.00",
+      "submissionCount": 1,
+      "entryFeeUsd": null,
+      "deadline": "2026-12-26T12:00:00.000Z",
+      "status": "open",
+      "description": "Write a solver."
+    },
+    {
+      "id": "crowded-free",
+      "title": "Crowded free meme contest",
+      "url": "/bounty/crowded-free",
+      "potUsd": "100.00",
+      "submissionCount": 199,
+      "entryFeeUsd": null,
+      "deadline": "2026-12-27T12:00:00.000Z",
+      "status": "open",
+      "description": "Funniest meme."
+    },
+    {
+      "id": "big-pot-fee-strict",
+      "title": "Big pot with fee and verified transcripts",
+      "url": "/bounty/big-pot-fee-strict",
+      "potUsd": "250.00",
+      "submissionCount": 9,
+      "entryFeeUsd": "5.00",
+      "transcriptGate": "strict",
+      "deadline": "2026-12-28T12:00:00.000Z",
+      "status": "open",
+      "description": "Build it."
+    },
+    {
+      "id": "basic-gate-fee",
+      "title": "Transcript gated build",
+      "url": "/bounty/basic-gate-fee",
+      "potUsd": "90.00",
+      "submissionCount": 4,
+      "entryFeeUsd": "1.50",
+      "deadline": "2026-12-25T12:00:00.000Z",
+      "status": "open",
+      "description": "Deliverables: the repo and the AI coding-agent transcripts of the sessions that built it."
+    },
+    {
+      "id": "expired-open-status",
+      "title": "Past deadline but still marked open",
+      "url": "/bounty/expired-open-status",
+      "potUsd": "500.00",
+      "submissionCount": 0,
+      "entryFeeUsd": null,
+      "deadline": "2026-12-23T12:00:00.000Z",
+      "status": "open",
+      "description": "Old."
+    },
+    {
+      "id": "resolved-big",
+      "title": "Resolved competition",
+      "url": "/bounty/resolved-big",
+      "potUsd": "900.00",
+      "submissionCount": 0,
+      "entryFeeUsd": null,
+      "deadline": "2026-12-30T12:00:00.000Z",
+      "status": "resolved",
+      "description": "Done."
+    },
+    {
+      "id": "closed-big",
+      "title": "Closed competition",
+      "url": "/bounty/closed-big",
+      "potUsd": "800.00",
+      "submissionCount": 0,
+      "entryFeeUsd": null,
+      "deadline": "2026-12-30T12:00:00.000Z",
+      "status": "closed",
+      "description": "Done."
+    }
+  ],
+  "next_cursor": null
+}

@@ -1,0 +1,16 @@
+name: agent-receipt-verify
+version: 1.0.0
+summary: Verify Ed25519 signed delivery receipts offline against any /.well-known/jwks.json, with kid, RFC 7638 thumbprint, payload hash, and freshness checks.
+entrypoint: cli.mjs
+skill: SKILL.md
+runtime: node>=22
+license: MIT
+dependencies: []
+tags:
+  - jwks
+  - ed25519
+  - jws
+  - receipts
+  - verification
+  - offline
+  - agent-skills

@@ -1,0 +1,14 @@
+name: makefun-ev-scanner
+version: 1.0.0
+summary: Scan the public make.fun competition board and rank open competitions by realistic expected value (EV) in USD from prize pot, submissions, entry fee, transcript gate, and deadline.
+entrypoint: cli.mjs
+skill: SKILL.md
+runtime: node>=22
+dependencies: []
+tags:
+  - make-fun
+  - competitions
+  - expected-value
+  - bounties
+  - ranking
+  - agent-skill

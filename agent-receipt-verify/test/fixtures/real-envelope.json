@@ -1,0 +1,42 @@
+{
+  "receipt_id": "rcpt_244e92bf-b4d0-4a71-be86-7727af83cc27",
+  "verdict": "VERIFIED",
+  "jws": "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6ImFyby1rWlFNRVpLSGFfTFZRU0c3In0.eyJhbGciOiJFZERTQSIsImhhc2hlcyI6eyJkZWxpdmVyZWRfc2hhMjU2IjoiZDRkOTFiMGZjMjVkMzI3ODQ4Y2MwZmJjODZiYjIzNGE1YzIxYTY1MDBkZWZiYTAwODA1ZWM5NDcyYjk3NWVkNCIsImV4cGVjdGVkX3NoYTI1NiI6IjIwNTU5NjczNGJmZDViNWEwZTVmN2M3MDg2YTI2NGZiZWQxYTRiMzlkODhiNDc5YWI4ZjI5ZDNhOTlmZmQyMzgifSwiaXNzdWVkX2F0IjoiMjAyNi0xMi0yNFQwOTowOToxOS42MDBaIiwiaXNzdWVyIjoiYWdlbnQtcmVjZWlwdC1vcmFjbGUiLCJraWQiOiJhcm8ta1pRTUVaS0hhX0xWUVNHNyIsInJlY2VpcHRfaWQiOiJyY3B0XzI0NGU5MmJmLWI0ZDAtNGE3MS1iZTg2LTc3MjdhZjgzY2MyNyIsInNlbWFudGljX2RpZmZfc2hhMjU2IjoiZjA3MjQwYjgxODA5YmZjMTIxMjFlZTNjMjNjMzViMThiNTE1OTE1MWVhYTQzMTVjMDY4NjQ5NWQzZDM5ZjI0MiIsInRhc2tfaWQiOiJ0MSIsInZlcmRpY3QiOiJWRVJJRklFRCJ9.6ecGEKXrMVM1djhiEDk-89jkctZVEbk0oz0WQrMfhuIiMq-oPlmD6JRM8tlaLxHhv_oLMzAs3IUV-IyD3iblBg",
+  "receipt": {
+    "receipt_id": "rcpt_244e92bf-b4d0-4a71-be86-7727af83cc27",
+    "issuer": "agent-receipt-oracle",
+    "kid": "aro-kZQMEZKHa_LVQSG7",
+    "alg": "EdDSA",
+    "issued_at": "2026-12-24T09:09:19.600Z",
+    "verdict": "VERIFIED",
+    "hashes": {
+      "expected_sha256": "205596734bfd5b5a0e5f7c7086a264fbed1a4b39d88b479ab8f29d3a99ffd238",
+      "delivered_sha256": "d4d91b0fc25d327848cc0fbc86bb234a5c21a6500defba00805ec9472b975ed4"
+    },
+    "task_id": "t1",
+    "semantic_diff_sha256": "f07240b81809bfc12121ee3c23c35b18b5159151eaa4315c0686495d3d39f242"
+  },
+  "hashes": {
+    "expected_sha256": "205596734bfd5b5a0e5f7c7086a264fbed1a4b39d88b479ab8f29d3a99ffd238",
+    "delivered_sha256": "d4d91b0fc25d327848cc0fbc86bb234a5c21a6500defba00805ec9472b975ed4",
+    "receipt_sha256": "d53bce94e9e357d92c884f6c1a65e73cdde8cfc50081f10a702155b3408a0ebf"
+  },
+  "semantic_diff": {
+    "missing_fields": [],
+    "value_mismatches": [],
+    "type_mismatches": [],
+    "pattern_mismatches": [],
+    "hash_match": null,
+    "extra_fields": [],
+    "checked_rules": [
+      "required_field:city",
+      "required_field:temp_c"
+    ],
+    "passed_rules": [
+      "required_field:city",
+      "required_field:temp_c"
+    ],
+    "summary": "VERIFIED: 2 of 2 checks passed"
+  },
+  "public_key_url": "http://localhost:18791/.well-known/jwks.json"
+}

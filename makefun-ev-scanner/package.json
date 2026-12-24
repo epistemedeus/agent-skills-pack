@@ -1,0 +1,30 @@
+{
+  "name": "makefun-ev-scanner",
+  "version": "1.0.0",
+  "description": "Scan the public make.fun competition board and rank open competitions by realistic expected value (EV) in USD from prize pot, submissions, entry fee, transcript gate, and deadline.",
+  "type": "module",
+  "bin": {
+    "makefun-ev-scanner": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT",
+  "files": [
+    "cli.mjs",
+    "lib.mjs",
+    "SKILL.md",
+    "README.md",
+    "clawhub.yaml"
+  ],
+  "keywords": [
+    "make.fun",
+    "competitions",
+    "expected-value",
+    "bounties",
+    "agent-skill"
+  ]
+}

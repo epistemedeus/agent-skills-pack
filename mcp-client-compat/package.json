@@ -1,0 +1,33 @@
+{
+  "name": "mcp-client-compat",
+  "version": "1.0.0",
+  "description": "Checks an MCP server against Claude Connectors, ChatGPT Apps, Cursor, and Cline client rules in one command and reports a per-client compatibility matrix with fixes.",
+  "type": "module",
+  "bin": {
+    "mcp-client-compat": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT",
+  "files": [
+    "cli.mjs",
+    "lib.mjs",
+    "SKILL.md",
+    "README.md",
+    "clawhub.yaml",
+    "test/"
+  ],
+  "keywords": [
+    "mcp",
+    "agent-skill",
+    "claude",
+    "chatgpt",
+    "cursor",
+    "cline",
+    "compatibility"
+  ]
+}
