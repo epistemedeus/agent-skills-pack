@@ -1,0 +1,19 @@
+name: domain-tls-dns-recon
+slug: domain-tls-dns-recon
+version: 1.0.0
+summary: Zero-dependency DNS, SPF, DMARC, TLS certificate, and RDAP domain reconnaissance that returns a 0 to 100 score, findings, and a PASS, WARN, or FAIL verdict for any domain or URL.
+description: Queries A, AAAA, MX, NS, TXT, and _dmarc TXT records, parses SPF terminal policy and DNS lookup count, parses DMARC p, sp, pct, rua, and ruf tags, inspects the TLS certificate, protocol, cipher, and trust chain with SNI, and reads registrar, registration, expiration, status, and nameservers from RDAP.
+entrypoint: cli.mjs
+skill: SKILL.md
+runtime: node>=22
+license: MIT
+dependencies: []
+tags:
+  - dns
+  - spf
+  - dmarc
+  - tls
+  - rdap
+  - domain
+  - recon
+  - agent-skills

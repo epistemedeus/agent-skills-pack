@@ -1,0 +1,23 @@
+{
+  "name": "mcp-load-latency-check",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "p50, p95, and p99 latency and reliability benchmark CLI for any remote MCP endpoint over Streamable HTTP, with warmup, concurrency, SSE parsing, session capture, and SLO pass or fail verdicts.",
+  "bin": {
+    "mcp-load-latency-check": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT",
+  "files": [
+    "cli.mjs",
+    "lib.mjs",
+    "SKILL.md",
+    "README.md",
+    "clawhub.yaml"
+  ]
+}

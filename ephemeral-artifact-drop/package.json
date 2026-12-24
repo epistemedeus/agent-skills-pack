@@ -1,0 +1,23 @@
+{
+  "name": "ephemeral-artifact-drop",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-dependency Node 22 CLI for signing, storing, retrieving, and verifying Ed25519-signed ephemeral agent artifacts in a local store or an HTTP drop server.",
+  "bin": {
+    "ephemeral-artifact-drop": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT",
+  "files": [
+    "cli.mjs",
+    "lib.mjs",
+    "SKILL.md",
+    "README.md",
+    "clawhub.yaml"
+  ]
+}

@@ -1,0 +1,19 @@
+name: x402-bazaar-price-scout
+slug: x402-bazaar-price-scout
+version: 1.0.0
+summary: Read-only x402 price scout. Probes one or many HTTP 402 endpoints unpaid, decodes x402 v1 JSON body and v2 PAYMENT-REQUIRED header quotes, checks v1/v2 parity, payTo, and the Base USDC asset, and compares each quote with the 1000 atomic Base USDC market floor as an exact multiple and tier (AT_FLOOR, COMPETITIVE, PREMIUM, OVERPRICED). Fleet mode ranks endpoints by price and reports min, median, max, and the cheapest URL.
+description: Compare live x402 quotes across endpoints with the 1000 atomic Base USDC market floor and find the cheapest clean quote.
+entrypoint: cli.mjs
+skill: SKILL.md
+runtime: node>=22
+license: MIT
+dependencies: []
+tags:
+  - x402
+  - http-402
+  - bazaar
+  - price
+  - scout
+  - base
+  - usdc
+  - agent-skills

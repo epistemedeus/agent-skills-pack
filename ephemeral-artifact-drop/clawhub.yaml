@@ -1,0 +1,19 @@
+name: ephemeral-artifact-drop
+slug: ephemeral-artifact-drop
+version: 1.0.0
+summary: Sign, store, retrieve, and verify Ed25519-signed ephemeral agent artifacts. Drops a file into a local store directory or an HTTP drop server, returns a signed receipt with id, sha256, keyId, and expiry, and fetches it back with TTL and maxReads burn-after-reading enforcement while checking the sha256 digest and Ed25519 signature against the embedded or a pinned public key. Includes a built-in HTTP drop server.
+description: Sign, store, retrieve, and verify Ed25519-signed ephemeral agent artifacts with a zero-dependency Node 22 CLI.
+entrypoint: cli.mjs
+skill: SKILL.md
+runtime: node>=22
+license: MIT
+dependencies: []
+tags:
+  - ed25519
+  - artifacts
+  - signing
+  - verification
+  - agent-handoff
+  - ephemeral
+  - crypto
+  - agent-skills

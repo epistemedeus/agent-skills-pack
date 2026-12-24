@@ -1,0 +1,23 @@
+{
+  "name": "x402-bazaar-price-scout",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Read-only x402 price scout that compares live HTTP 402 quotes across one or many endpoints with the 1000 atomic Base USDC market floor, checks v1 and v2 parity, payTo, and asset, and ranks the fleet by price.",
+  "bin": {
+    "x402-bazaar-price-scout": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT",
+  "files": [
+    "cli.mjs",
+    "lib.mjs",
+    "SKILL.md",
+    "README.md",
+    "clawhub.yaml"
+  ]
+}

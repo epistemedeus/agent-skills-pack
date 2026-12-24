@@ -1,0 +1,19 @@
+name: mcp-schema-auto-repair
+version: 1.0.0
+summary: Repair MCP tools/list schemas and RFC 9728 OAuth Protected Resource Metadata from local JSON files or live MCP URLs, returning Store-Gate ready JSON, a structured list of every change, and the matching WWW-Authenticate Bearer challenge.
+entrypoint: cli.mjs
+skill: SKILL.md
+runtime: node>=22
+dependencies: []
+tags:
+  - mcp
+  - tools-list
+  - json-schema
+  - store-gate
+  - claude
+  - chatgpt
+  - oauth
+  - rfc9728
+  - protected-resource-metadata
+  - autofix
+license: MIT
