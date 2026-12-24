@@ -1,0 +1,17 @@
+name: a2a-agent-card-validator
+slug: a2a-agent-card-validator
+version: 0.9.0
+summary: Validate an A2A v0.3 Agent Card from a domain, card URL, or local JSON file against the A2A protocol specification. Checks required fields, protocolVersion, HTTPS URLs, capabilities, input and output modes, provider, securitySchemes and security consistency, skill structure (id, name, description, tags, examples), and copy hygiene. Returns a 0 to 100 score, pass/warn/fail findings, and a PASS or FAIL verdict, with --strict to treat warnings as failures.
+description: Validate any A2A Agent Card before publishing it, with one read-only command.
+entrypoint: cli.mjs
+skill: SKILL.md
+runtime: node>=22
+license: MIT
+dependencies: []
+tags:
+  - a2a
+  - agent-card
+  - well-known
+  - validator
+  - agents
+  - agent-skills

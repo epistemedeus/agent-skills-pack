@@ -1,0 +1,16 @@
+name: openapi-to-mcp-generator
+version: 0.9.0
+summary: Convert an OpenAPI 3.0 or 3.1 JSON spec from a local file or URL into Store-Gate compliant MCP tools/list definitions and a runnable zero-dependency Node 22 MCP server.
+description: Resolves local $ref pointers, generates snake_case tool names, titles, clean descriptions, strict inputSchema objects with recursive additionalProperties false, and MCP annotations inferred from the HTTP method. Writes tools.json and mcp-server.mjs with stdio and Streamable HTTP transports.
+entrypoint: cli.mjs
+skill: SKILL.md
+runtime: node>=22
+dependencies: []
+tags:
+  - openapi
+  - mcp
+  - tools-list
+  - store-gate
+  - codegen
+  - api
+license: MIT

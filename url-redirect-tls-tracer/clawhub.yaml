@@ -1,0 +1,17 @@
+name: url-redirect-tls-tracer
+slug: url-redirect-tls-tracer
+version: 0.9.0
+summary: Trace every redirect hop of a URL, inspect the TLS handshake and certificate on each HTTPS hop, and return a hop table with a PASS, WARN, or FAIL verdict.
+description: Follows redirects manually up to --max-hops, records status, Location, timing, server, cache-control, and content-type per hop, reads protocol, cipher, subject, issuer, expiry, days remaining, and trust with an SNI TLS handshake, and detects redirect loops, HTTPS to HTTP downgrades, long chains, relative and absolute Location headers, missing Location on 3xx, and expired or expiring certificates.
+entrypoint: cli.mjs
+skill: SKILL.md
+runtime: node>=22
+license: MIT
+dependencies: []
+tags:
+  - redirect
+  - http
+  - tls
+  - certificate
+  - seo
+  - agent-skills

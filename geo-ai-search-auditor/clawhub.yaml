@@ -1,0 +1,19 @@
+name: geo-ai-search-auditor
+slug: geo-ai-search-auditor
+version: 0.9.0
+summary: Generative Engine Optimization and AI search readiness auditor that returns a 0 to 100 GEO score, a PASS, WARN, or FAIL verdict, and prioritized fixes for any domain or URL.
+description: Probes llms.txt, llms-full.txt, robots.txt, sitemap.xml, and the homepage. Checks robots.txt rules for GPTBot, OAI-SearchBot, ClaudeBot, Claude-SearchBot, PerplexityBot, Google-Extended, CCBot, and Applebot-Extended, validates llms.txt Markdown structure, and inspects homepage JSON-LD, canonical link, meta description, OpenGraph, and dash usage.
+entrypoint: cli.mjs
+skill: SKILL.md
+runtime: node>=22
+license: MIT
+dependencies: []
+tags:
+  - geo
+  - ai-search
+  - llms-txt
+  - robots-txt
+  - json-ld
+  - sitemap
+  - seo
+  - agent-skills

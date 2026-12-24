@@ -1,0 +1,23 @@
+{
+  "name": "indexnow-sitemap-submitter",
+  "version": "0.9.0",
+  "type": "module",
+  "description": "Zero-dependency IndexNow key verifier, sitemap URL extractor, and batch submission CLI with dry-run previews and live POST to any IndexNow endpoint.",
+  "bin": {
+    "indexnow-sitemap-submitter": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT",
+  "files": [
+    "cli.mjs",
+    "lib.mjs",
+    "SKILL.md",
+    "README.md",
+    "clawhub.yaml"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "x402-discovery-auditor",
+  "version": "0.9.0",
+  "type": "module",
+  "description": "Audits a domain, paid x402 endpoint, or local snapshot for x402 Bazaar discovery readiness: /.well-known/x402, v2 PAYMENT-REQUIRED header with extensions.bazaar, v1 outputSchema.input, v1/v2 quote parity, payTo, Base USDC asset, and the separate Stripe USD buy_url.",
+  "bin": {
+    "x402-discovery-auditor": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT",
+  "files": [
+    "cli.mjs",
+    "lib.mjs",
+    "SKILL.md",
+    "README.md",
+    "clawhub.yaml"
+  ]
+}

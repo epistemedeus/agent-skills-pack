@@ -1,0 +1,16 @@
+name: http-security-header-grader
+version: 0.9.0
+summary: Grade any HTTP or HTTPS URL or offline header file on modern security headers with a 0 to 100 score, A+ to F letter grade, remediation snippets, and a --min-grade CI gate.
+description: Checks Strict-Transport-Security, Content-Security-Policy, X-Content-Type-Options, X-Frame-Options and CSP frame-ancestors, Referrer-Policy, Permissions-Policy, Cross-Origin-Opener-Policy, Cross-Origin-Resource-Policy, and information leak headers such as Server and X-Powered-By.
+entrypoint: cli.mjs
+skill: SKILL.md
+runtime: node>=22
+dependencies: []
+tags:
+  - security-headers
+  - hsts
+  - csp
+  - grading
+  - ci
+  - http
+license: MIT

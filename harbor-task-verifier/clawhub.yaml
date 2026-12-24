@@ -1,0 +1,18 @@
+name: harbor-task-verifier
+slug: harbor-task-verifier
+version: 0.9.0
+summary: Strict verifier for Harbor 1.4 benchmark tasks and anti-reward-hacking verifier scripts. Checks task.toml schema_version 1.4, metadata, timeouts and resources, reward plumbing to /logs/verifier/reward.txt, strict shell flags, instruction leakage, Dockerfile peeking at solution or tests, and trivial rewards. Prints a 0-100 score, pass/warn/fail findings, and a PASS or FAIL verdict.
+description: Verify Harbor 1.4 task directories and anti-reward-hacking verifier hygiene with a zero-dependency Node 22 CLI.
+entrypoint: cli.mjs
+skill: SKILL.md
+runtime: node>=22
+license: MIT
+dependencies: []
+tags:
+  - harbor
+  - benchmark
+  - verifier
+  - reward-hacking
+  - toml
+  - agent-eval
+  - agent-skills

@@ -1,0 +1,18 @@
+name: oauth-prm-jwks-inspector
+slug: oauth-prm-jwks-inspector
+version: 0.9.0
+summary: Trace an MCP server or OAuth API from its 401 Bearer challenge through RFC 9728 Protected Resource Metadata and RFC 8414 authorization server metadata to its JWKS, validate every signing key, and verify JWTs against those keys.
+description: Reads the WWW-Authenticate resource_metadata pointer, fetches path-aware and root well-known PRM documents, checks the PRM resource and AS issuer for exact identifier match including trailing-slash drift, confirms S256 PKCE, Dynamic Client Registration, and jwks_uri, then validates each JWK for key type, kid uniqueness, use, alg, private parameter exposure, and clean node:crypto import. With --token it verifies a JWT signature, kid, alg, exp, iss, and aud offline.
+entrypoint: cli.mjs
+skill: SKILL.md
+runtime: node>=22
+license: MIT
+dependencies: []
+tags:
+  - mcp
+  - oauth
+  - rfc9728
+  - jwks
+  - jwt
+  - pkce
+  - agent-skills

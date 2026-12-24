@@ -1,0 +1,34 @@
+{
+  "name": "email-auth-spf-dmarc-checker",
+  "version": "0.9.0",
+  "description": "Zero-dependency email authentication auditor for SPF, DMARC, DKIM selectors, BIMI, and MTA-STS with DNS-over-HTTPS fallback, a 0 to 100 deliverability score, a PASS, WARN, or FAIL verdict, and exact DNS TXT remediation lines.",
+  "type": "module",
+  "bin": {
+    "email-auth-spf-dmarc-checker": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT",
+  "keywords": [
+    "spf",
+    "dmarc",
+    "dkim",
+    "bimi",
+    "mta-sts",
+    "email",
+    "deliverability",
+    "dns",
+    "agent-skills"
+  ],
+  "files": [
+    "cli.mjs",
+    "lib.mjs",
+    "SKILL.md",
+    "README.md",
+    "clawhub.yaml"
+  ]
+}

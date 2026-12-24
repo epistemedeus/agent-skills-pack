@@ -1,0 +1,20 @@
+name: email-auth-spf-dmarc-checker
+slug: email-auth-spf-dmarc-checker
+version: 0.9.0
+summary: Deep email authentication auditor for SPF, DMARC, DKIM selectors, BIMI, and MTA-STS that returns a 0 to 100 deliverability score, a PASS, WARN, or FAIL verdict, and exact DNS TXT remediation lines.
+description: Reads MX, SPF, DMARC, DKIM selector, BIMI, and MTA-STS records over DNS with automatic DNS-over-HTTPS fallback. Detects missing and multiple SPF records, recursive SPF lookup counts above 10, deprecated ptr, and the all qualifier; parses DMARC p, sp, pct, adkim, aspf, rua, ruf, and fo; checks DKIM selectors for revoked and short keys; and reports BIMI and MTA-STS presence.
+entrypoint: cli.mjs
+skill: SKILL.md
+runtime: node>=22
+license: MIT
+dependencies: []
+tags:
+  - spf
+  - dmarc
+  - dkim
+  - bimi
+  - mta-sts
+  - email
+  - deliverability
+  - dns
+  - agent-skills

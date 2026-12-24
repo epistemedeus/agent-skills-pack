@@ -1,0 +1,31 @@
+{
+  "name": "http-security-header-grader",
+  "version": "0.9.0",
+  "description": "Grade any HTTP or HTTPS URL or offline header file on modern web and API security headers with a 0 to 100 score, letter grade, remediations, and a CI min-grade gate.",
+  "type": "module",
+  "bin": {
+    "http-security-header-grader": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT",
+  "files": [
+    "cli.mjs",
+    "lib.mjs",
+    "SKILL.md",
+    "README.md",
+    "clawhub.yaml"
+  ],
+  "keywords": [
+    "security-headers",
+    "hsts",
+    "csp",
+    "grading",
+    "ci",
+    "agent-skill"
+  ]
+}

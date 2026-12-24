@@ -1,0 +1,33 @@
+{
+  "name": "geo-ai-search-auditor",
+  "version": "0.9.0",
+  "description": "Zero-dependency Generative Engine Optimization (GEO) and AI search readiness auditor for llms.txt, robots.txt AI crawler rules, sitemap.xml, and homepage JSON-LD, canonical, OpenGraph, and metadata, with a 0 to 100 GEO score, a PASS, WARN, or FAIL verdict, and prioritized fixes.",
+  "type": "module",
+  "bin": {
+    "geo-ai-search-auditor": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT",
+  "keywords": [
+    "geo",
+    "ai-search",
+    "llms-txt",
+    "robots-txt",
+    "json-ld",
+    "sitemap",
+    "seo",
+    "agent-skills"
+  ],
+  "files": [
+    "cli.mjs",
+    "lib.mjs",
+    "SKILL.md",
+    "README.md",
+    "clawhub.yaml"
+  ]
+}
