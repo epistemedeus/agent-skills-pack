@@ -1,0 +1,14 @@
+name: stripe-webhook-audit
+version: 1.0.0
+summary: Audit Stripe webhook handlers for raw-body HMAC signature bugs, missing event.id idempotency, and minor-unit math errors, and verify Stripe v1 signatures offline.
+entrypoint: cli.mjs
+skill: SKILL.md
+runtime: node>=22
+dependencies: []
+tags:
+  - stripe
+  - webhooks
+  - signature-verification
+  - idempotency
+  - payments
+  - agent-skill

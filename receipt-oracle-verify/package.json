@@ -1,0 +1,18 @@
+{
+  "name": "receipt-oracle-verify",
+  "version": "1.0.0",
+  "description": "Offline Ed25519 verification of Agent-Receipt-Oracle delivery receipts and generic signed receipt envelopes.",
+  "type": "module",
+  "bin": {
+    "receipt-oracle-verify": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT",
+  "keywords": ["agent-receipt-oracle", "ed25519", "jws", "receipts", "verification", "agent-skills"],
+  "files": ["cli.mjs", "lib.mjs", "SKILL.md", "README.md", "clawhub.yaml"]
+}

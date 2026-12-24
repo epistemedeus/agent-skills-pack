@@ -1,0 +1,15 @@
+name: openapi-breaking-diff
+version: 1.0.0
+summary: Fast semantic breaking-change detector for OpenAPI 3.x JSON and YAML specs, with $ref resolution, rule IDs, and CI exit codes.
+entrypoint: cli.mjs
+skill: SKILL.md
+runtime: node>=22
+dependencies: []
+tags:
+  - openapi
+  - breaking-changes
+  - api-diff
+  - agent-skill
+  - ci
+  - sdk
+license: MIT

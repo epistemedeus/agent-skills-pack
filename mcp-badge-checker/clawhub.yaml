@@ -1,0 +1,16 @@
+name: mcp-badge-checker
+version: 1.0.0
+summary: Verify live StoreGate status badges in READMEs and flag stale, broken, or failing badges and MCP endpoints with line numbers and fixes.
+entrypoint: cli.mjs
+skill: SKILL.md
+runtime: node>=22
+dependencies: []
+tags:
+  - mcp
+  - agent-skill
+  - storegate
+  - badge
+  - readme
+  - status
+  - monitoring
+license: MIT

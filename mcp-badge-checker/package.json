@@ -1,0 +1,32 @@
+{
+  "name": "mcp-badge-checker",
+  "version": "1.0.0",
+  "description": "Verify live StoreGate status badges and flag stale, broken, or failing MCP endpoints referenced in READMEs.",
+  "type": "module",
+  "bin": {
+    "mcp-badge-checker": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT",
+  "files": [
+    "cli.mjs",
+    "lib.mjs",
+    "SKILL.md",
+    "README.md",
+    "clawhub.yaml",
+    "test/"
+  ],
+  "keywords": [
+    "mcp",
+    "agent-skill",
+    "storegate",
+    "badge",
+    "readme",
+    "status"
+  ]
+}

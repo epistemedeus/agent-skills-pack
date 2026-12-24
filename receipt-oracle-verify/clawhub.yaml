@@ -1,0 +1,16 @@
+name: receipt-oracle-verify
+version: 1.0.0
+summary: Verify Ed25519 signed Agent-Receipt-Oracle delivery receipts and generic signed receipts fully offline, with tamper, key, hash, expiry, and kid checks.
+entrypoint: cli.mjs
+skill: SKILL.md
+runtime: node>=22
+license: MIT
+dependencies: []
+tags:
+  - agent-receipt-oracle
+  - ed25519
+  - jws
+  - receipts
+  - verification
+  - offline
+  - agent-skills

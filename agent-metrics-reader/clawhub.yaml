@@ -1,0 +1,14 @@
+name: agent-metrics-reader
+version: 1.0.0
+summary: Poll /api/metrics across Railway and HTTP services and print an external traffic vs internal QA summary table and JSON report.
+entrypoint: cli.mjs
+skill: SKILL.md
+runtime: node>=22
+dependencies: []
+tags:
+  - metrics
+  - railway
+  - agent-traffic
+  - observability
+  - monitoring
+  - agent-skill

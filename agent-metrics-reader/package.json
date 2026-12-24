@@ -1,0 +1,30 @@
+{
+  "name": "agent-metrics-reader",
+  "version": "1.0.0",
+  "description": "Poll /api/metrics across Railway and HTTP services and print an external traffic vs internal QA summary table and JSON report.",
+  "type": "module",
+  "bin": {
+    "agent-metrics-reader": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT",
+  "files": [
+    "cli.mjs",
+    "lib.mjs",
+    "SKILL.md",
+    "README.md",
+    "clawhub.yaml"
+  ],
+  "keywords": [
+    "metrics",
+    "railway",
+    "agent-traffic",
+    "observability",
+    "agent-skill"
+  ]
+}
