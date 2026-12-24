@@ -1,0 +1,23 @@
+{
+  "name": "x402-mpp-preflight",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Read-only preflight safety inspector for HTTP 402 Payment Required challenges (x402, MPP, L402).",
+  "bin": {
+    "x402-mpp-preflight": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT",
+  "files": [
+    "cli.mjs",
+    "lib.mjs",
+    "SKILL.md",
+    "README.md",
+    "clawhub.yaml"
+  ]
+}

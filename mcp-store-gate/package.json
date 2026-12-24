@@ -1,0 +1,32 @@
+{
+  "name": "mcp-store-gate",
+  "version": "1.0.0",
+  "description": "Pre-submission gate for MCP servers targeting the Claude Connectors Directory, ChatGPT Apps and MCP Store, and the Official MCP Registry.",
+  "type": "module",
+  "bin": {
+    "mcp-store-gate": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT",
+  "files": [
+    "cli.mjs",
+    "lib.mjs",
+    "SKILL.md",
+    "README.md",
+    "clawhub.yaml",
+    "test/"
+  ],
+  "keywords": [
+    "mcp",
+    "agent-skill",
+    "claude",
+    "chatgpt",
+    "mcp-registry",
+    "preflight"
+  ]
+}

@@ -1,0 +1,16 @@
+name: x402-mpp-preflight
+version: 1.0.0
+summary: Inspect HTTP 402 payment challenges (x402, MPP, L402) for price, currency, drift, buy_url safety, expiry, and payee, and get ALLOW or BLOCK before an agent pays.
+entrypoint: cli.mjs
+skill: SKILL.md
+runtime: node>=22
+license: MIT
+dependencies: []
+tags:
+  - x402
+  - mpp
+  - l402
+  - http-402
+  - payments
+  - preflight
+  - agent-skills

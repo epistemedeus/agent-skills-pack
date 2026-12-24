@@ -1,0 +1,31 @@
+{
+  "name": "http200-semantic-guard",
+  "version": "1.0.0",
+  "description": "Catches silent semantic bugs hidden under HTTP 200 OK: wrong-entity returns, unit and currency drift, renamed fields, and soft-errors in 200.",
+  "type": "module",
+  "bin": {
+    "http200-semantic-guard": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT",
+  "files": [
+    "cli.mjs",
+    "lib.mjs",
+    "SKILL.md",
+    "README.md",
+    "clawhub.yaml"
+  ],
+  "keywords": [
+    "agent-skills",
+    "http-200",
+    "semantic-guard",
+    "schema-drift",
+    "unit-drift",
+    "cli"
+  ]
+}

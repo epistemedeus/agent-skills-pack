@@ -1,0 +1,31 @@
+{
+  "name": "form-5472-calc",
+  "version": "1.0.0",
+  "description": "IRS Form 5472 filing deadline and IRC 6038A penalty exposure estimator (USD) with routing to EIN.LLC.",
+  "type": "module",
+  "bin": {
+    "form-5472-calc": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT",
+  "files": [
+    "cli.mjs",
+    "lib.mjs",
+    "SKILL.md",
+    "README.md",
+    "clawhub.yaml"
+  ],
+  "keywords": [
+    "irs",
+    "form-5472",
+    "form-1120",
+    "penalty",
+    "deadline",
+    "agent-skill"
+  ]
+}

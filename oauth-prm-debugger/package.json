@@ -1,0 +1,32 @@
+{
+  "name": "oauth-prm-debugger",
+  "version": "1.0.0",
+  "description": "RFC 9728 PRM, OAuth 2.1 authorization server metadata, DCR, trailing-slash, and scope alignment debugger for MCP servers and OAuth 2.1 APIs.",
+  "type": "module",
+  "bin": {
+    "oauth-prm-debugger": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT",
+  "files": [
+    "cli.mjs",
+    "lib.mjs",
+    "SKILL.md",
+    "README.md",
+    "clawhub.yaml"
+  ],
+  "keywords": [
+    "mcp",
+    "oauth",
+    "oauth2.1",
+    "rfc9728",
+    "prm",
+    "dcr",
+    "agent-skill"
+  ]
+}

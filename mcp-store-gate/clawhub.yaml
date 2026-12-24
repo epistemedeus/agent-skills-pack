@@ -1,0 +1,16 @@
+name: mcp-store-gate
+version: 1.0.0
+summary: Pre-submission gate that checks an MCP server against Claude Connectors Directory, ChatGPT Apps and MCP Store, and Official MCP Registry server.json requirements.
+entrypoint: cli.mjs
+skill: SKILL.md
+runtime: node>=22
+dependencies: []
+tags:
+  - mcp
+  - agent-skill
+  - claude
+  - chatgpt
+  - mcp-registry
+  - preflight
+  - oauth
+license: MIT

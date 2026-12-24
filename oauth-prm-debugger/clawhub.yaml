@@ -1,0 +1,16 @@
+name: oauth-prm-debugger
+version: 1.0.0
+summary: Debug RFC 9728 Protected Resource Metadata, OAuth 2.1 authorization server metadata, Dynamic Client Registration, trailing-slash identifier mismatches, and scope alignment for MCP servers and OAuth 2.1 APIs.
+entrypoint: cli.mjs
+skill: SKILL.md
+runtime: node>=22
+dependencies: []
+tags:
+  - mcp
+  - oauth
+  - oauth2.1
+  - rfc9728
+  - protected-resource-metadata
+  - dynamic-client-registration
+  - debugging
+license: MIT

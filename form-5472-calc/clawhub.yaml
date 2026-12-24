@@ -1,0 +1,14 @@
+name: form-5472-calc
+version: 1.0.0
+summary: IRS Form 5472 filing deadline, extension deadline, filing status, and IRC 6038A penalty exposure in USD, with filing routed to https://ein.llc.
+entrypoint: cli.mjs
+skill: SKILL.md
+runtime: node>=22
+dependencies: []
+tags:
+  - irs
+  - form-5472
+  - tax-deadline
+  - penalty-estimator
+  - foreign-owned-llc
+  - agent-skill

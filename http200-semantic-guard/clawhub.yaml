@@ -1,0 +1,16 @@
+name: http200-semantic-guard
+version: 1.0.0
+summary: Catches silent semantic bugs hidden under HTTP 200 OK, including wrong-entity returns, unit and currency drift, renamed fields, and soft-errors in 200.
+entrypoint: cli.mjs
+skill: SKILL.md
+runtime: node>=22
+license: MIT
+dependencies: []
+tags:
+  - agent-skills
+  - http-200
+  - semantic-guard
+  - schema-drift
+  - unit-drift
+  - api-integrity
+  - cli
