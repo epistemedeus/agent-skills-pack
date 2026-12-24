@@ -1,0 +1,32 @@
+{
+  "name": "mcp-registry-oidc-init",
+  "version": "1.0.0",
+  "description": "Generates an Official MCP Registry server.json and a GitHub Actions publish workflow with github-oidc, and validates both before publishing.",
+  "type": "module",
+  "bin": {
+    "mcp-registry-oidc-init": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT",
+  "files": [
+    "cli.mjs",
+    "lib.mjs",
+    "SKILL.md",
+    "README.md",
+    "clawhub.yaml",
+    "test/"
+  ],
+  "keywords": [
+    "mcp",
+    "mcp-registry",
+    "server.json",
+    "github-oidc",
+    "github-actions",
+    "agent-skill"
+  ]
+}

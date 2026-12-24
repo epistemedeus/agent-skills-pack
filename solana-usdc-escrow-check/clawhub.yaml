@@ -1,0 +1,16 @@
+name: solana-usdc-escrow-check
+version: 1.0.0
+summary: Read-only Solana USDC escrow verifier for mint EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, checking mint, state, owner, delegate and close authority safety, and exact minimum USDC balance.
+entrypoint: cli.mjs
+skill: SKILL.md
+runtime: node>=22
+license: MIT
+dependencies: []
+tags:
+  - solana
+  - usdc
+  - escrow
+  - spl-token
+  - json-rpc
+  - verification
+  - agent-skills

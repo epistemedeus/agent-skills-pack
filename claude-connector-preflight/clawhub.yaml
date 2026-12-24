@@ -1,0 +1,16 @@
+name: claude-connector-preflight
+version: 1.0.0
+summary: Preflight a Claude Connector in one command. Checks OAuth 2.1 Protected Resource Metadata, authorization server metadata, PKCE S256, and Dynamic Client Registration, runs the Streamable HTTP MCP lifecycle, and verifies tool titles, descriptions, the four boolean annotations, and input schemas.
+entrypoint: cli.mjs
+skill: SKILL.md
+runtime: node>=22
+dependencies: []
+tags:
+  - mcp
+  - claude
+  - connectors
+  - oauth
+  - streamable-http
+  - agent-skill
+  - preflight
+license: MIT

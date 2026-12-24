@@ -1,0 +1,15 @@
+name: chatgpt-app-schema-lint
+version: 1.0.0
+summary: Validates OpenAI ChatGPT Apps tool JSON schemas, including recursive additionalProperties false, byte limits, descriptions, prompt-steering wording, names, required keys, and annotations, and generates or checks a 5 positive plus 3 negative evaluation scaffold.
+entrypoint: cli.mjs
+skill: SKILL.md
+runtime: node>=22
+dependencies: []
+tags:
+  - chatgpt-apps
+  - mcp
+  - json-schema
+  - lint
+  - evals
+  - agent-skill
+license: MIT

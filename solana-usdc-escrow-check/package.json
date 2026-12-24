@@ -1,0 +1,32 @@
+{
+  "name": "solana-usdc-escrow-check",
+  "version": "1.0.0",
+  "description": "Read-only Solana JSON-RPC verifier for Solana USDC escrow accounts: mint authenticity, token account state, owner, delegate and close authority safety, and exact minimum USDC balance.",
+  "type": "module",
+  "bin": {
+    "solana-usdc-escrow-check": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT",
+  "keywords": [
+    "solana",
+    "usdc",
+    "escrow",
+    "spl-token",
+    "json-rpc",
+    "verification",
+    "agent-skills"
+  ],
+  "files": [
+    "cli.mjs",
+    "lib.mjs",
+    "SKILL.md",
+    "README.md",
+    "clawhub.yaml"
+  ]
+}

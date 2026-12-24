@@ -1,0 +1,17 @@
+name: x402-bazaar-audit
+version: 1.0.0
+summary: Read-only live HTTP 402 audit comparing a PayAI Bazaar catalog entry or catalog list with the live endpoint quote. Validates x402 v2 extensions.bazaar and v1 outputSchema.input, flags price drift, payTo swaps, placeholder payTo addresses, wrong Base USDC asset or network, spend cap breaches, and unsafe card buy_url fallbacks.
+entrypoint: cli.mjs
+skill: SKILL.md
+runtime: node>=22
+license: MIT
+dependencies: []
+tags:
+  - x402
+  - payai
+  - bazaar
+  - http-402
+  - base
+  - usdc
+  - audit
+  - agent-skills

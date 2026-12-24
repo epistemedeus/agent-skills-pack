@@ -1,0 +1,32 @@
+{
+  "name": "claude-connector-preflight",
+  "version": "1.0.0",
+  "description": "Preflight a Claude Connector in one command: OAuth 2.1 PRM, AS, and DCR discovery, the Streamable HTTP MCP lifecycle, and tool titles, annotations, and schemas.",
+  "type": "module",
+  "bin": {
+    "claude-connector-preflight": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT",
+  "files": [
+    "cli.mjs",
+    "lib.mjs",
+    "SKILL.md",
+    "README.md",
+    "clawhub.yaml",
+    "test/"
+  ],
+  "keywords": [
+    "mcp",
+    "claude",
+    "connectors",
+    "oauth",
+    "agent-skill",
+    "preflight"
+  ]
+}

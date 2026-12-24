@@ -1,0 +1,16 @@
+name: mcp-registry-oidc-init
+version: 1.0.0
+summary: Generates an Official MCP Registry server.json manifest and a ready-to-run GitHub Actions workflow that publishes with github-oidc, and validates existing server.json and workflow files before publishing.
+entrypoint: cli.mjs
+skill: SKILL.md
+runtime: node>=22
+dependencies: []
+tags:
+  - mcp
+  - mcp-registry
+  - server-json
+  - github-oidc
+  - github-actions
+  - publishing
+  - agent-skill
+license: MIT

@@ -1,0 +1,32 @@
+{
+  "name": "chatgpt-app-schema-lint",
+  "version": "1.0.0",
+  "description": "Validates OpenAI ChatGPT Apps tool JSON schemas and generates or checks a 5 positive + 3 negative evaluation scaffold for submission readiness.",
+  "type": "module",
+  "bin": {
+    "chatgpt-app-schema-lint": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT",
+  "files": [
+    "cli.mjs",
+    "lib.mjs",
+    "SKILL.md",
+    "README.md",
+    "clawhub.yaml",
+    "test/"
+  ],
+  "keywords": [
+    "chatgpt-apps",
+    "mcp",
+    "json-schema",
+    "lint",
+    "evals",
+    "agent-skill"
+  ]
+}
