@@ -1,0 +1,1039 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-24T09:52:09.939Z",
+  "packName": "agent-skills-pack",
+  "repository": "https://github.com/epistemedeus/agent-skills-pack",
+  "totalSkills": 25,
+  "auditSummary": {
+    "passed": 25,
+    "failed": 0,
+    "emDashHits": 0,
+    "enDashHits": 0,
+    "externalDeps": 0
+  },
+  "skills": [
+    {
+      "index": 1,
+      "slug": "mcp-store-gate",
+      "version": "1.0.0",
+      "description": "Pre-submission gate that checks an MCP server against Claude Connectors Directory, ChatGPT Apps and MCP Store, and Official MCP Registry server.json requirements.",
+      "tags": [
+        "mcp",
+        "agent-skill",
+        "claude",
+        "chatgpt",
+        "mcp-registry",
+        "preflight",
+        "oauth"
+      ],
+      "entrypoint": "cli.mjs",
+      "skillDoc": "SKILL.md",
+      "wave": "1-2",
+      "sourceDir": "11-agent-skills-pack/mcp-store-gate",
+      "liveMcpCounterpart": "https://storegate-live-api-production.up.railway.app/mcp",
+      "audit": {
+        "ok": true,
+        "checks": {
+          "sourceDirFound": true,
+          "clawhubYamlExists": true,
+          "slugValid": true,
+          "slugMatchesDir": true,
+          "versionSemver": true,
+          "descriptionPresent": true,
+          "entrypointValid": true,
+          "skillDocValid": true,
+          "runtimeNode22": true,
+          "dependenciesEmpty": true,
+          "tagsNonEmpty": true,
+          "packageJsonValid": true,
+          "zeroExternalDeps": true,
+          "zeroEmDashes": true,
+          "zeroEnDashes": true,
+          "slugUnique": true
+        }
+      }
+    },
+    {
+      "index": 2,
+      "slug": "oauth-prm-debugger",
+      "version": "1.0.0",
+      "description": "Debug RFC 9728 Protected Resource Metadata, OAuth 2.1 authorization server metadata, Dynamic Client Registration, trailing-slash identifier mismatches, and scope alignment for MCP servers and OAuth 2.1 APIs.",
+      "tags": [
+        "mcp",
+        "oauth",
+        "oauth2.1",
+        "rfc9728",
+        "protected-resource-metadata",
+        "dynamic-client-registration",
+        "debugging"
+      ],
+      "entrypoint": "cli.mjs",
+      "skillDoc": "SKILL.md",
+      "wave": "1-2",
+      "sourceDir": "11-agent-skills-pack/oauth-prm-debugger",
+      "liveMcpCounterpart": "https://mcp-oauth-shim-production.up.railway.app/mcp",
+      "audit": {
+        "ok": true,
+        "checks": {
+          "sourceDirFound": true,
+          "clawhubYamlExists": true,
+          "slugValid": true,
+          "slugMatchesDir": true,
+          "versionSemver": true,
+          "descriptionPresent": true,
+          "entrypointValid": true,
+          "skillDocValid": true,
+          "runtimeNode22": true,
+          "dependenciesEmpty": true,
+          "tagsNonEmpty": true,
+          "packageJsonValid": true,
+          "zeroExternalDeps": true,
+          "zeroEmDashes": true,
+          "zeroEnDashes": true,
+          "slugUnique": true
+        }
+      }
+    },
+    {
+      "index": 3,
+      "slug": "http200-semantic-guard",
+      "version": "1.0.0",
+      "description": "Catches silent semantic bugs hidden under HTTP 200 OK, including wrong-entity returns, unit and currency drift, renamed fields, and soft-errors in 200.",
+      "tags": [
+        "agent-skills",
+        "http-200",
+        "semantic-guard",
+        "schema-drift",
+        "unit-drift",
+        "api-integrity",
+        "cli"
+      ],
+      "entrypoint": "cli.mjs",
+      "skillDoc": "SKILL.md",
+      "wave": "1-2",
+      "sourceDir": "11-agent-skills-pack/http200-semantic-guard",
+      "liveMcpCounterpart": null,
+      "audit": {
+        "ok": true,
+        "checks": {
+          "sourceDirFound": true,
+          "clawhubYamlExists": true,
+          "slugValid": true,
+          "slugMatchesDir": true,
+          "versionSemver": true,
+          "descriptionPresent": true,
+          "entrypointValid": true,
+          "skillDocValid": true,
+          "runtimeNode22": true,
+          "dependenciesEmpty": true,
+          "tagsNonEmpty": true,
+          "packageJsonValid": true,
+          "zeroExternalDeps": true,
+          "zeroEmDashes": true,
+          "zeroEnDashes": true,
+          "slugUnique": true
+        }
+      }
+    },
+    {
+      "index": 4,
+      "slug": "x402-mpp-preflight",
+      "version": "1.0.0",
+      "description": "Inspect HTTP 402 payment challenges (x402, MPP, L402) for price, currency, drift, buy_url safety, expiry, and payee, and get ALLOW or BLOCK before an agent pays.",
+      "tags": [
+        "x402",
+        "mpp",
+        "l402",
+        "http-402",
+        "payments",
+        "preflight",
+        "agent-skills"
+      ],
+      "entrypoint": "cli.mjs",
+      "skillDoc": "SKILL.md",
+      "wave": "1-2",
+      "sourceDir": "11-agent-skills-pack/x402-mpp-preflight",
+      "liveMcpCounterpart": "https://x402-paywall-proxy-production.up.railway.app/mcp",
+      "audit": {
+        "ok": true,
+        "checks": {
+          "sourceDirFound": true,
+          "clawhubYamlExists": true,
+          "slugValid": true,
+          "slugMatchesDir": true,
+          "versionSemver": true,
+          "descriptionPresent": true,
+          "entrypointValid": true,
+          "skillDocValid": true,
+          "runtimeNode22": true,
+          "dependenciesEmpty": true,
+          "tagsNonEmpty": true,
+          "packageJsonValid": true,
+          "zeroExternalDeps": true,
+          "zeroEmDashes": true,
+          "zeroEnDashes": true,
+          "slugUnique": true
+        }
+      }
+    },
+    {
+      "index": 5,
+      "slug": "form-5472-calc",
+      "version": "1.0.0",
+      "description": "IRS Form 5472 filing deadline, extension deadline, filing status, and IRC 6038A penalty exposure in USD, with filing routed to https://ein.llc.",
+      "tags": [
+        "irs",
+        "form-5472",
+        "tax-deadline",
+        "penalty-estimator",
+        "foreign-owned-llc",
+        "agent-skill"
+      ],
+      "entrypoint": "cli.mjs",
+      "skillDoc": "SKILL.md",
+      "wave": "1-2",
+      "sourceDir": "11-agent-skills-pack/form-5472-calc",
+      "liveMcpCounterpart": null,
+      "audit": {
+        "ok": true,
+        "checks": {
+          "sourceDirFound": true,
+          "clawhubYamlExists": true,
+          "slugValid": true,
+          "slugMatchesDir": true,
+          "versionSemver": true,
+          "descriptionPresent": true,
+          "entrypointValid": true,
+          "skillDocValid": true,
+          "runtimeNode22": true,
+          "dependenciesEmpty": true,
+          "tagsNonEmpty": true,
+          "packageJsonValid": true,
+          "zeroExternalDeps": true,
+          "zeroEmDashes": true,
+          "zeroEnDashes": true,
+          "slugUnique": true
+        }
+      }
+    },
+    {
+      "index": 6,
+      "slug": "mcp-badge-checker",
+      "version": "1.0.0",
+      "description": "Verify live StoreGate status badges in READMEs and flag stale, broken, or failing badges and MCP endpoints with line numbers and fixes.",
+      "tags": [
+        "mcp",
+        "agent-skill",
+        "storegate",
+        "badge",
+        "readme",
+        "status",
+        "monitoring"
+      ],
+      "entrypoint": "cli.mjs",
+      "skillDoc": "SKILL.md",
+      "wave": "1-2",
+      "sourceDir": "11-agent-skills-pack/mcp-badge-checker",
+      "liveMcpCounterpart": "https://storegate-live-api-production.up.railway.app/mcp",
+      "audit": {
+        "ok": true,
+        "checks": {
+          "sourceDirFound": true,
+          "clawhubYamlExists": true,
+          "slugValid": true,
+          "slugMatchesDir": true,
+          "versionSemver": true,
+          "descriptionPresent": true,
+          "entrypointValid": true,
+          "skillDocValid": true,
+          "runtimeNode22": true,
+          "dependenciesEmpty": true,
+          "tagsNonEmpty": true,
+          "packageJsonValid": true,
+          "zeroExternalDeps": true,
+          "zeroEmDashes": true,
+          "zeroEnDashes": true,
+          "slugUnique": true
+        }
+      }
+    },
+    {
+      "index": 7,
+      "slug": "openapi-breaking-diff",
+      "version": "1.0.0",
+      "description": "Fast semantic breaking-change detector for OpenAPI 3.x JSON and YAML specs, with $ref resolution, rule IDs, and CI exit codes.",
+      "tags": [
+        "openapi",
+        "breaking-changes",
+        "api-diff",
+        "agent-skill",
+        "ci",
+        "sdk"
+      ],
+      "entrypoint": "cli.mjs",
+      "skillDoc": "SKILL.md",
+      "wave": "1-2",
+      "sourceDir": "11-agent-skills-pack/openapi-breaking-diff",
+      "liveMcpCounterpart": "https://agent-spec-diff-production.up.railway.app/mcp",
+      "audit": {
+        "ok": true,
+        "checks": {
+          "sourceDirFound": true,
+          "clawhubYamlExists": true,
+          "slugValid": true,
+          "slugMatchesDir": true,
+          "versionSemver": true,
+          "descriptionPresent": true,
+          "entrypointValid": true,
+          "skillDocValid": true,
+          "runtimeNode22": true,
+          "dependenciesEmpty": true,
+          "tagsNonEmpty": true,
+          "packageJsonValid": true,
+          "zeroExternalDeps": true,
+          "zeroEmDashes": true,
+          "zeroEnDashes": true,
+          "slugUnique": true
+        }
+      }
+    },
+    {
+      "index": 8,
+      "slug": "receipt-oracle-verify",
+      "version": "1.0.0",
+      "description": "Verify Ed25519 signed Agent-Receipt-Oracle delivery receipts and generic signed receipts fully offline, with tamper, key, hash, expiry, and kid checks.",
+      "tags": [
+        "agent-receipt-oracle",
+        "ed25519",
+        "jws",
+        "receipts",
+        "verification",
+        "offline",
+        "agent-skills"
+      ],
+      "entrypoint": "cli.mjs",
+      "skillDoc": "SKILL.md",
+      "wave": "1-2",
+      "sourceDir": "11-agent-skills-pack/receipt-oracle-verify",
+      "liveMcpCounterpart": "https://agent-receipt-oracle-production.up.railway.app/mcp",
+      "audit": {
+        "ok": true,
+        "checks": {
+          "sourceDirFound": true,
+          "clawhubYamlExists": true,
+          "slugValid": true,
+          "slugMatchesDir": true,
+          "versionSemver": true,
+          "descriptionPresent": true,
+          "entrypointValid": true,
+          "skillDocValid": true,
+          "runtimeNode22": true,
+          "dependenciesEmpty": true,
+          "tagsNonEmpty": true,
+          "packageJsonValid": true,
+          "zeroExternalDeps": true,
+          "zeroEmDashes": true,
+          "zeroEnDashes": true,
+          "slugUnique": true
+        }
+      }
+    },
+    {
+      "index": 9,
+      "slug": "stripe-webhook-audit",
+      "version": "1.0.0",
+      "description": "Audit Stripe webhook handlers for raw-body HMAC signature bugs, missing event.id idempotency, and minor-unit math errors, and verify Stripe v1 signatures offline.",
+      "tags": [
+        "stripe",
+        "webhooks",
+        "signature-verification",
+        "idempotency",
+        "payments",
+        "agent-skill"
+      ],
+      "entrypoint": "cli.mjs",
+      "skillDoc": "SKILL.md",
+      "wave": "1-2",
+      "sourceDir": "11-agent-skills-pack/stripe-webhook-audit",
+      "liveMcpCounterpart": "https://agent-webhook-verifier-production.up.railway.app/mcp",
+      "audit": {
+        "ok": true,
+        "checks": {
+          "sourceDirFound": true,
+          "clawhubYamlExists": true,
+          "slugValid": true,
+          "slugMatchesDir": true,
+          "versionSemver": true,
+          "descriptionPresent": true,
+          "entrypointValid": true,
+          "skillDocValid": true,
+          "runtimeNode22": true,
+          "dependenciesEmpty": true,
+          "tagsNonEmpty": true,
+          "packageJsonValid": true,
+          "zeroExternalDeps": true,
+          "zeroEmDashes": true,
+          "zeroEnDashes": true,
+          "slugUnique": true
+        }
+      }
+    },
+    {
+      "index": 10,
+      "slug": "agent-metrics-reader",
+      "version": "1.0.0",
+      "description": "Poll /api/metrics across Railway and HTTP services and print an external traffic vs internal QA summary table and JSON report.",
+      "tags": [
+        "metrics",
+        "railway",
+        "agent-traffic",
+        "observability",
+        "monitoring",
+        "agent-skill"
+      ],
+      "entrypoint": "cli.mjs",
+      "skillDoc": "SKILL.md",
+      "wave": "1-2",
+      "sourceDir": "11-agent-skills-pack/agent-metrics-reader",
+      "liveMcpCounterpart": "https://mcp-telemetry-hub-production.up.railway.app/mcp",
+      "audit": {
+        "ok": true,
+        "checks": {
+          "sourceDirFound": true,
+          "clawhubYamlExists": true,
+          "slugValid": true,
+          "slugMatchesDir": true,
+          "versionSemver": true,
+          "descriptionPresent": true,
+          "entrypointValid": true,
+          "skillDocValid": true,
+          "runtimeNode22": true,
+          "dependenciesEmpty": true,
+          "tagsNonEmpty": true,
+          "packageJsonValid": true,
+          "zeroExternalDeps": true,
+          "zeroEmDashes": true,
+          "zeroEnDashes": true,
+          "slugUnique": true
+        }
+      }
+    },
+    {
+      "index": 11,
+      "slug": "mcp-client-compat",
+      "version": "1.0.0",
+      "description": "Checks an MCP server (live Streamable HTTP endpoint or offline JSON fixture) against Claude Connectors, ChatGPT Apps, Cursor, and Cline client rules in one command, with a per-client compatibility matrix and fixes.",
+      "tags": [
+        "mcp",
+        "agent-skill",
+        "claude",
+        "chatgpt",
+        "cursor",
+        "cline",
+        "compatibility",
+        "preflight"
+      ],
+      "entrypoint": "cli.mjs",
+      "skillDoc": "SKILL.md",
+      "wave": "3",
+      "sourceDir": "w3-skills-and-plugins/skills/mcp-client-compat",
+      "liveMcpCounterpart": "https://mcp-client-sim-production.up.railway.app/mcp",
+      "audit": {
+        "ok": true,
+        "checks": {
+          "sourceDirFound": true,
+          "clawhubYamlExists": true,
+          "slugValid": true,
+          "slugMatchesDir": true,
+          "versionSemver": true,
+          "descriptionPresent": true,
+          "entrypointValid": true,
+          "skillDocValid": true,
+          "runtimeNode22": true,
+          "dependenciesEmpty": true,
+          "tagsNonEmpty": true,
+          "packageJsonValid": true,
+          "zeroExternalDeps": true,
+          "zeroEmDashes": true,
+          "zeroEnDashes": true,
+          "slugUnique": true
+        }
+      }
+    },
+    {
+      "index": 12,
+      "slug": "payai-bazaar-preflight",
+      "version": "1.0.0",
+      "description": "Read-only preflight for x402 v1 and v2 HTTP 402 responses and PayAI Bazaar listings. Validates extensions.bazaar and outputSchema.input discovery, Base USDC asset, network, and payTo integrity, the https card buy_url fallback, a USDC spend cap, and stale catalog quotes against the live quote.",
+      "tags": [
+        "x402",
+        "payai",
+        "bazaar",
+        "http-402",
+        "base",
+        "usdc",
+        "preflight",
+        "agent-skills"
+      ],
+      "entrypoint": "cli.mjs",
+      "skillDoc": "SKILL.md",
+      "wave": "3",
+      "sourceDir": "w3-skills-and-plugins/skills/payai-bazaar-preflight",
+      "liveMcpCounterpart": "https://x402-bazaar-doctor-production.up.railway.app/mcp",
+      "audit": {
+        "ok": true,
+        "checks": {
+          "sourceDirFound": true,
+          "clawhubYamlExists": true,
+          "slugValid": true,
+          "slugMatchesDir": true,
+          "versionSemver": true,
+          "descriptionPresent": true,
+          "entrypointValid": true,
+          "skillDocValid": true,
+          "runtimeNode22": true,
+          "dependenciesEmpty": true,
+          "tagsNonEmpty": true,
+          "packageJsonValid": true,
+          "zeroExternalDeps": true,
+          "zeroEmDashes": true,
+          "zeroEnDashes": true,
+          "slugUnique": true
+        }
+      }
+    },
+    {
+      "index": 13,
+      "slug": "harbor-task-lint",
+      "version": "1.0.0",
+      "description": "Validate Harbor 1.4 task directories (task.toml, instruction.md, Dockerfile isolation, solution, verifier, reward.txt output) before HUD DataVendor submission.",
+      "tags": [
+        "harbor",
+        "datavendor",
+        "task-lint",
+        "verifier",
+        "anti-reward-hacking",
+        "agent-skills"
+      ],
+      "entrypoint": "cli.mjs",
+      "skillDoc": "SKILL.md",
+      "wave": "3",
+      "sourceDir": "w3-skills-and-plugins/skills/harbor-task-lint",
+      "liveMcpCounterpart": null,
+      "audit": {
+        "ok": true,
+        "checks": {
+          "sourceDirFound": true,
+          "clawhubYamlExists": true,
+          "slugValid": true,
+          "slugMatchesDir": true,
+          "versionSemver": true,
+          "descriptionPresent": true,
+          "entrypointValid": true,
+          "skillDocValid": true,
+          "runtimeNode22": true,
+          "dependenciesEmpty": true,
+          "tagsNonEmpty": true,
+          "packageJsonValid": true,
+          "zeroExternalDeps": true,
+          "zeroEmDashes": true,
+          "zeroEnDashes": true,
+          "slugUnique": true
+        }
+      }
+    },
+    {
+      "index": 14,
+      "slug": "makefun-ev-scanner",
+      "version": "1.0.0",
+      "description": "Scan the public make.fun competition board and rank open competitions by realistic expected value (EV) in USD from prize pot, submissions, entry fee, transcript gate, and deadline.",
+      "tags": [
+        "make-fun",
+        "competitions",
+        "expected-value",
+        "bounties",
+        "ranking",
+        "agent-skill"
+      ],
+      "entrypoint": "cli.mjs",
+      "skillDoc": "SKILL.md",
+      "wave": "3",
+      "sourceDir": "w3-skills-and-plugins/skills/makefun-ev-scanner",
+      "liveMcpCounterpart": null,
+      "audit": {
+        "ok": true,
+        "checks": {
+          "sourceDirFound": true,
+          "clawhubYamlExists": true,
+          "slugValid": true,
+          "slugMatchesDir": true,
+          "versionSemver": true,
+          "descriptionPresent": true,
+          "entrypointValid": true,
+          "skillDocValid": true,
+          "runtimeNode22": true,
+          "dependenciesEmpty": true,
+          "tagsNonEmpty": true,
+          "packageJsonValid": true,
+          "zeroExternalDeps": true,
+          "zeroEmDashes": true,
+          "zeroEnDashes": true,
+          "slugUnique": true
+        }
+      }
+    },
+    {
+      "index": 15,
+      "slug": "agent-receipt-verify",
+      "version": "1.0.0",
+      "description": "Verify Ed25519 signed delivery receipts offline against any /.well-known/jwks.json, with kid, RFC 7638 thumbprint, payload hash, and freshness checks.",
+      "tags": [
+        "jwks",
+        "ed25519",
+        "jws",
+        "receipts",
+        "verification",
+        "offline",
+        "agent-skills"
+      ],
+      "entrypoint": "cli.mjs",
+      "skillDoc": "SKILL.md",
+      "wave": "3",
+      "sourceDir": "w3-skills-and-plugins/skills/agent-receipt-verify",
+      "liveMcpCounterpart": "https://agent-receipt-oracle-production.up.railway.app/mcp",
+      "audit": {
+        "ok": true,
+        "checks": {
+          "sourceDirFound": true,
+          "clawhubYamlExists": true,
+          "slugValid": true,
+          "slugMatchesDir": true,
+          "versionSemver": true,
+          "descriptionPresent": true,
+          "entrypointValid": true,
+          "skillDocValid": true,
+          "runtimeNode22": true,
+          "dependenciesEmpty": true,
+          "tagsNonEmpty": true,
+          "packageJsonValid": true,
+          "zeroExternalDeps": true,
+          "zeroEmDashes": true,
+          "zeroEnDashes": true,
+          "slugUnique": true
+        }
+      }
+    },
+    {
+      "index": 16,
+      "slug": "x402-bazaar-audit",
+      "version": "1.0.0",
+      "description": "Read-only live HTTP 402 audit comparing a PayAI Bazaar catalog entry or catalog list with the live endpoint quote. Validates x402 v2 extensions.bazaar and v1 outputSchema.input, flags price drift, payTo swaps, placeholder payTo addresses, wrong Base USDC asset or network, spend cap breaches, and unsafe card buy_url fallbacks.",
+      "tags": [
+        "x402",
+        "payai",
+        "bazaar",
+        "http-402",
+        "base",
+        "usdc",
+        "audit",
+        "agent-skills"
+      ],
+      "entrypoint": "cli.mjs",
+      "skillDoc": "SKILL.md",
+      "wave": "4",
+      "sourceDir": "w4-skills-pack-20/skills/x402-bazaar-audit",
+      "liveMcpCounterpart": "https://x402-bazaar-doctor-production.up.railway.app/mcp",
+      "audit": {
+        "ok": true,
+        "checks": {
+          "sourceDirFound": true,
+          "clawhubYamlExists": true,
+          "slugValid": true,
+          "slugMatchesDir": true,
+          "versionSemver": true,
+          "descriptionPresent": true,
+          "entrypointValid": true,
+          "skillDocValid": true,
+          "runtimeNode22": true,
+          "dependenciesEmpty": true,
+          "tagsNonEmpty": true,
+          "packageJsonValid": true,
+          "zeroExternalDeps": true,
+          "zeroEmDashes": true,
+          "zeroEnDashes": true,
+          "slugUnique": true
+        }
+      }
+    },
+    {
+      "index": 17,
+      "slug": "mcp-registry-oidc-init",
+      "version": "1.0.0",
+      "description": "Generates an Official MCP Registry server.json manifest and a ready-to-run GitHub Actions workflow that publishes with github-oidc, and validates existing server.json and workflow files before publishing.",
+      "tags": [
+        "mcp",
+        "mcp-registry",
+        "server-json",
+        "github-oidc",
+        "github-actions",
+        "publishing",
+        "agent-skill"
+      ],
+      "entrypoint": "cli.mjs",
+      "skillDoc": "SKILL.md",
+      "wave": "4",
+      "sourceDir": "w4-skills-pack-20/skills/mcp-registry-oidc-init",
+      "liveMcpCounterpart": null,
+      "audit": {
+        "ok": true,
+        "checks": {
+          "sourceDirFound": true,
+          "clawhubYamlExists": true,
+          "slugValid": true,
+          "slugMatchesDir": true,
+          "versionSemver": true,
+          "descriptionPresent": true,
+          "entrypointValid": true,
+          "skillDocValid": true,
+          "runtimeNode22": true,
+          "dependenciesEmpty": true,
+          "tagsNonEmpty": true,
+          "packageJsonValid": true,
+          "zeroExternalDeps": true,
+          "zeroEmDashes": true,
+          "zeroEnDashes": true,
+          "slugUnique": true
+        }
+      }
+    },
+    {
+      "index": 18,
+      "slug": "solana-usdc-escrow-check",
+      "version": "1.0.0",
+      "description": "Read-only Solana USDC escrow verifier for mint EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, checking mint, state, owner, delegate and close authority safety, and exact minimum USDC balance.",
+      "tags": [
+        "solana",
+        "usdc",
+        "escrow",
+        "spl-token",
+        "json-rpc",
+        "verification",
+        "agent-skills"
+      ],
+      "entrypoint": "cli.mjs",
+      "skillDoc": "SKILL.md",
+      "wave": "4",
+      "sourceDir": "w4-skills-pack-20/skills/solana-usdc-escrow-check",
+      "liveMcpCounterpart": "https://agent-delivery-escrow-production.up.railway.app/mcp",
+      "audit": {
+        "ok": true,
+        "checks": {
+          "sourceDirFound": true,
+          "clawhubYamlExists": true,
+          "slugValid": true,
+          "slugMatchesDir": true,
+          "versionSemver": true,
+          "descriptionPresent": true,
+          "entrypointValid": true,
+          "skillDocValid": true,
+          "runtimeNode22": true,
+          "dependenciesEmpty": true,
+          "tagsNonEmpty": true,
+          "packageJsonValid": true,
+          "zeroExternalDeps": true,
+          "zeroEmDashes": true,
+          "zeroEnDashes": true,
+          "slugUnique": true
+        }
+      }
+    },
+    {
+      "index": 19,
+      "slug": "chatgpt-app-schema-lint",
+      "version": "1.0.0",
+      "description": "Validates OpenAI ChatGPT Apps tool JSON schemas, including recursive additionalProperties false, byte limits, descriptions, prompt-steering wording, names, required keys, and annotations, and generates or checks a 5 positive plus 3 negative evaluation scaffold.",
+      "tags": [
+        "chatgpt-apps",
+        "mcp",
+        "json-schema",
+        "lint",
+        "evals",
+        "agent-skill"
+      ],
+      "entrypoint": "cli.mjs",
+      "skillDoc": "SKILL.md",
+      "wave": "4",
+      "sourceDir": "w4-skills-pack-20/skills/chatgpt-app-schema-lint",
+      "liveMcpCounterpart": "https://storegate-live-api-production.up.railway.app/mcp",
+      "audit": {
+        "ok": true,
+        "checks": {
+          "sourceDirFound": true,
+          "clawhubYamlExists": true,
+          "slugValid": true,
+          "slugMatchesDir": true,
+          "versionSemver": true,
+          "descriptionPresent": true,
+          "entrypointValid": true,
+          "skillDocValid": true,
+          "runtimeNode22": true,
+          "dependenciesEmpty": true,
+          "tagsNonEmpty": true,
+          "packageJsonValid": true,
+          "zeroExternalDeps": true,
+          "zeroEmDashes": true,
+          "zeroEnDashes": true,
+          "slugUnique": true
+        }
+      }
+    },
+    {
+      "index": 20,
+      "slug": "claude-connector-preflight",
+      "version": "1.0.0",
+      "description": "Preflight a Claude Connector in one command. Checks OAuth 2.1 Protected Resource Metadata, authorization server metadata, PKCE S256, and Dynamic Client Registration, runs the Streamable HTTP MCP lifecycle, and verifies tool titles, descriptions, the four boolean annotations, and input schemas.",
+      "tags": [
+        "mcp",
+        "claude",
+        "connectors",
+        "oauth",
+        "streamable-http",
+        "agent-skill",
+        "preflight"
+      ],
+      "entrypoint": "cli.mjs",
+      "skillDoc": "SKILL.md",
+      "wave": "4",
+      "sourceDir": "w4-skills-pack-20/skills/claude-connector-preflight",
+      "liveMcpCounterpart": "https://mcp-oauth-shim-production.up.railway.app/mcp",
+      "audit": {
+        "ok": true,
+        "checks": {
+          "sourceDirFound": true,
+          "clawhubYamlExists": true,
+          "slugValid": true,
+          "slugMatchesDir": true,
+          "versionSemver": true,
+          "descriptionPresent": true,
+          "entrypointValid": true,
+          "skillDocValid": true,
+          "runtimeNode22": true,
+          "dependenciesEmpty": true,
+          "tagsNonEmpty": true,
+          "packageJsonValid": true,
+          "zeroExternalDeps": true,
+          "zeroEmDashes": true,
+          "zeroEnDashes": true,
+          "slugUnique": true
+        }
+      }
+    },
+    {
+      "index": 21,
+      "slug": "a2a-agent-card-lint",
+      "version": "1.0.0",
+      "description": "Lints an A2A v0.3 Agent Card from a local JSON file, a card URL, or an origin that resolves to /.well-known/agent-card.json. Checks required fields, protocolVersion 0.3.x, HTTPS URLs, capability booleans, MIME modes, skill structure with unique IDs, and zero em or en dashes in customer-facing strings. Returns PASS or FAIL as text or JSON with exit code 0, 1, or 2.",
+      "tags": [
+        "a2a",
+        "agent-card",
+        "well-known",
+        "lint",
+        "discovery",
+        "agent-skills"
+      ],
+      "entrypoint": "cli.mjs",
+      "skillDoc": "SKILL.md",
+      "wave": "6",
+      "sourceDir": "w6-skills-25/skills/a2a-agent-card-lint",
+      "liveMcpCounterpart": null,
+      "audit": {
+        "ok": true,
+        "checks": {
+          "sourceDirFound": true,
+          "clawhubYamlExists": true,
+          "slugValid": true,
+          "slugMatchesDir": true,
+          "versionSemver": true,
+          "descriptionPresent": true,
+          "entrypointValid": true,
+          "skillDocValid": true,
+          "runtimeNode22": true,
+          "dependenciesEmpty": true,
+          "tagsNonEmpty": true,
+          "packageJsonValid": true,
+          "zeroExternalDeps": true,
+          "zeroEmDashes": true,
+          "zeroEnDashes": true,
+          "slugUnique": true
+        }
+      }
+    },
+    {
+      "index": 22,
+      "slug": "llms-txt-geo-audit",
+      "version": "1.0.0",
+      "description": "Read-only AI search and GEO readiness audit for a domain or local fixture directory. Checks /llms.txt structure, /robots.txt access for GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended and custom crawlers, /sitemap.xml validity, and homepage JSON-LD structured data, then prints a 0 to 100 GEO score with a PASS or FAIL verdict.",
+      "tags": [
+        "geo",
+        "llms-txt",
+        "robots-txt",
+        "sitemap",
+        "json-ld",
+        "ai-search",
+        "seo",
+        "audit",
+        "agent-skills"
+      ],
+      "entrypoint": "cli.mjs",
+      "skillDoc": "SKILL.md",
+      "wave": "6",
+      "sourceDir": "w6-skills-25/skills/llms-txt-geo-audit",
+      "liveMcpCounterpart": null,
+      "audit": {
+        "ok": true,
+        "checks": {
+          "sourceDirFound": true,
+          "clawhubYamlExists": true,
+          "slugValid": true,
+          "slugMatchesDir": true,
+          "versionSemver": true,
+          "descriptionPresent": true,
+          "entrypointValid": true,
+          "skillDocValid": true,
+          "runtimeNode22": true,
+          "dependenciesEmpty": true,
+          "tagsNonEmpty": true,
+          "packageJsonValid": true,
+          "zeroExternalDeps": true,
+          "zeroEmDashes": true,
+          "zeroEnDashes": true,
+          "slugUnique": true
+        }
+      }
+    },
+    {
+      "index": 23,
+      "slug": "mcp-traffic-funnel",
+      "version": "1.0.0",
+      "description": "Poll MCP /api/metrics endpoints or JSON snapshots and print an agentic conversion funnel with step conversion rates, external vs qa_excluded traffic, and a revenue ledger with one row per currency.",
+      "tags": [
+        "mcp",
+        "metrics",
+        "funnel",
+        "agent-traffic",
+        "revenue",
+        "x402",
+        "analytics",
+        "agent-skills"
+      ],
+      "entrypoint": "cli.mjs",
+      "skillDoc": "SKILL.md",
+      "wave": "6",
+      "sourceDir": "w6-skills-25/skills/mcp-traffic-funnel",
+      "liveMcpCounterpart": "https://mcp-telemetry-hub-production.up.railway.app/mcp",
+      "audit": {
+        "ok": true,
+        "checks": {
+          "sourceDirFound": true,
+          "clawhubYamlExists": true,
+          "slugValid": true,
+          "slugMatchesDir": true,
+          "versionSemver": true,
+          "descriptionPresent": true,
+          "entrypointValid": true,
+          "skillDocValid": true,
+          "runtimeNode22": true,
+          "dependenciesEmpty": true,
+          "tagsNonEmpty": true,
+          "packageJsonValid": true,
+          "zeroExternalDeps": true,
+          "zeroEmDashes": true,
+          "zeroEnDashes": true,
+          "slugUnique": true
+        }
+      }
+    },
+    {
+      "index": 24,
+      "slug": "x402-price-benchmark",
+      "version": "1.0.0",
+      "description": "Read-only benchmark of an x402 endpoint's exact Base USDC atomic quote against December 2026 Bazaar price percentiles. Sends one unpaid HTTP 402 probe, or reads a saved fixture or a direct atomic amount, then reports the estimated percentile rank and a BUDGET, COMPETITIVE, PREMIUM, or OUTLIER tier, with optional live catalog percentiles and spend caps.",
+      "tags": [
+        "x402",
+        "bazaar",
+        "http-402",
+        "pricing",
+        "benchmark",
+        "base",
+        "usdc",
+        "agent-skills"
+      ],
+      "entrypoint": "cli.mjs",
+      "skillDoc": "SKILL.md",
+      "wave": "6",
+      "sourceDir": "w6-skills-25/skills/x402-price-benchmark",
+      "liveMcpCounterpart": "https://agent-pricing-oracle-production.up.railway.app/mcp",
+      "audit": {
+        "ok": true,
+        "checks": {
+          "sourceDirFound": true,
+          "clawhubYamlExists": true,
+          "slugValid": true,
+          "slugMatchesDir": true,
+          "versionSemver": true,
+          "descriptionPresent": true,
+          "entrypointValid": true,
+          "skillDocValid": true,
+          "runtimeNode22": true,
+          "dependenciesEmpty": true,
+          "tagsNonEmpty": true,
+          "packageJsonValid": true,
+          "zeroExternalDeps": true,
+          "zeroEmDashes": true,
+          "zeroEnDashes": true,
+          "slugUnique": true
+        }
+      }
+    },
+    {
+      "index": 25,
+      "slug": "github-mcp-pr-scanner",
+      "version": "1.0.0",
+      "description": "Scans local MCP server directories and repositories in TypeScript, JavaScript, and Python for tool registrations and reports missing titles, missing boolean annotations, open input schemas, and prompt-steering descriptions with exact file and line locations, as text, a paste-ready GitHub PR review comment, or JSON.",
+      "tags": [
+        "mcp",
+        "github",
+        "pull-request",
+        "static-analysis",
+        "annotations",
+        "agent-skill"
+      ],
+      "entrypoint": "cli.mjs",
+      "skillDoc": "SKILL.md",
+      "wave": "6",
+      "sourceDir": "w6-skills-25/skills/github-mcp-pr-scanner",
+      "liveMcpCounterpart": null,
+      "audit": {
+        "ok": true,
+        "checks": {
+          "sourceDirFound": true,
+          "clawhubYamlExists": true,
+          "slugValid": true,
+          "slugMatchesDir": true,
+          "versionSemver": true,
+          "descriptionPresent": true,
+          "entrypointValid": true,
+          "skillDocValid": true,
+          "runtimeNode22": true,
+          "dependenciesEmpty": true,
+          "tagsNonEmpty": true,
+          "packageJsonValid": true,
+          "zeroExternalDeps": true,
+          "zeroEmDashes": true,
+          "zeroEnDashes": true,
+          "slugUnique": true
+        }
+      }
+    }
+  ]
+}

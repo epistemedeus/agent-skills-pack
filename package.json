@@ -1,0 +1,21 @@
+{
+  "name": "agent-skills-pack",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "25 standalone zero-dependency Agent Skills and CLIs plus cross-client MCP installer.",
+  "bin": {
+    "agent-skills-pack": "./bin/agent-skills-pack.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "audit-clawhub": "node ./bin/agent-skills-pack.mjs audit-clawhub"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/epistemedeus/agent-skills-pack.git"
+  }
+}
