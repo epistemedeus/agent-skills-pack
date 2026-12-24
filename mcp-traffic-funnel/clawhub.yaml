@@ -1,0 +1,17 @@
+name: mcp-traffic-funnel
+version: 1.0.0
+summary: Poll MCP /api/metrics endpoints or JSON snapshots and print an agentic conversion funnel with step conversion rates, external vs qa_excluded traffic, and a revenue ledger with one row per currency.
+entrypoint: cli.mjs
+skill: SKILL.md
+runtime: node>=22
+license: MIT
+dependencies: []
+tags:
+  - mcp
+  - metrics
+  - funnel
+  - agent-traffic
+  - revenue
+  - x402
+  - analytics
+  - agent-skills

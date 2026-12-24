@@ -1,0 +1,23 @@
+{
+  "name": "mcp-traffic-funnel",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Poll /api/metrics endpoints or JSON snapshots and print an agentic conversion funnel with a currency-separated revenue ledger.",
+  "bin": {
+    "mcp-traffic-funnel": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT",
+  "files": [
+    "cli.mjs",
+    "lib.mjs",
+    "SKILL.md",
+    "README.md",
+    "clawhub.yaml"
+  ]
+}

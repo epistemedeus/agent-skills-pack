@@ -1,0 +1,15 @@
+name: github-mcp-pr-scanner
+version: 1.0.0
+summary: Scans local MCP server directories and repositories in TypeScript, JavaScript, and Python for tool registrations and reports missing titles, missing boolean annotations, open input schemas, and prompt-steering descriptions with exact file and line locations, as text, a paste-ready GitHub PR review comment, or JSON.
+entrypoint: cli.mjs
+skill: SKILL.md
+runtime: node>=22
+dependencies: []
+tags:
+  - mcp
+  - github
+  - pull-request
+  - static-analysis
+  - annotations
+  - agent-skill
+license: MIT

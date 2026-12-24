@@ -1,0 +1,15 @@
+name: a2a-agent-card-lint
+version: 1.0.0
+summary: Lints an A2A v0.3 Agent Card from a local JSON file, a card URL, or an origin that resolves to /.well-known/agent-card.json. Checks required fields, protocolVersion 0.3.x, HTTPS URLs, capability booleans, MIME modes, skill structure with unique IDs, and zero em or en dashes in customer-facing strings. Returns PASS or FAIL as text or JSON with exit code 0, 1, or 2.
+entrypoint: cli.mjs
+skill: SKILL.md
+runtime: node>=22
+license: MIT
+dependencies: []
+tags:
+  - a2a
+  - agent-card
+  - well-known
+  - lint
+  - discovery
+  - agent-skills

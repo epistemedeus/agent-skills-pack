@@ -1,0 +1,47 @@
+{
+  "protocolVersion": "0.3.0",
+  "name": "Store Gate Agent",
+  "description": "Checks MCP server submissions before store review and returns a fix list.",
+  "url": "https://storegate.example.com/a2a",
+  "preferredTransport": "JSONRPC",
+  "provider": {
+    "organization": "Pilot",
+    "url": "https://ein.llc"
+  },
+  "documentationUrl": "https://storegate.example.com/docs",
+  "version": "1.0.0",
+  "capabilities": {
+    "streaming": true,
+    "pushNotifications": false,
+    "stateTransitionHistory": false
+  },
+  "defaultInputModes": [
+    "text/plain",
+    "application/json"
+  ],
+  "defaultOutputModes": [
+    "application/json"
+  ],
+  "skills": [
+    {
+      "id": "scan",
+      "name": "Scan server",
+      "description": "Scans an MCP server and returns findings.",
+      "tags": [
+        "mcp",
+        "audit"
+      ],
+      "examples": [
+        "Scan https://mcp.example.com/mcp"
+      ]
+    },
+    {
+      "id": "report",
+      "name": "Build report",
+      "description": "Builds a submission report.",
+      "tags": [
+        "report"
+      ]
+    }
+  ]
+}

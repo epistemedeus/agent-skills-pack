@@ -1,0 +1,17 @@
+name: x402-price-benchmark
+version: 1.0.0
+summary: Read-only benchmark of an x402 endpoint's exact Base USDC atomic quote against December 2026 Bazaar price percentiles. Sends one unpaid HTTP 402 probe, or reads a saved fixture or a direct atomic amount, then reports the estimated percentile rank and a BUDGET, COMPETITIVE, PREMIUM, or OUTLIER tier, with optional live catalog percentiles and spend caps.
+entrypoint: cli.mjs
+skill: SKILL.md
+runtime: node>=22
+license: MIT
+dependencies: []
+tags:
+  - x402
+  - bazaar
+  - http-402
+  - pricing
+  - benchmark
+  - base
+  - usdc
+  - agent-skills

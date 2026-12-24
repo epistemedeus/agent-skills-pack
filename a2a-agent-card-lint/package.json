@@ -1,0 +1,24 @@
+{
+  "name": "a2a-agent-card-lint",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Lints A2A v0.3 Agent Cards from a local file, card URL, or origin: required fields, protocolVersion, HTTPS URLs, capabilities, MIME modes, skills, and dash hygiene.",
+  "bin": {
+    "a2a-agent-card-lint": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT",
+  "files": [
+    "cli.mjs",
+    "lib.mjs",
+    "SKILL.md",
+    "README.md",
+    "clawhub.yaml",
+    "examples"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "github-mcp-pr-scanner",
+  "version": "1.0.0",
+  "description": "Static scanner for MCP tool registrations in TypeScript, JavaScript, and Python sources that reports missing titles, annotations, strict input schemas, and prompt-steering descriptions as file:line findings, a PR-ready Markdown review comment, or JSON.",
+  "type": "module",
+  "bin": {
+    "github-mcp-pr-scanner": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT",
+  "files": [
+    "cli.mjs",
+    "lib.mjs",
+    "SKILL.md",
+    "README.md",
+    "clawhub.yaml",
+    "test/"
+  ],
+  "keywords": [
+    "mcp",
+    "github",
+    "pull-request",
+    "static-analysis",
+    "annotations",
+    "agent-skill"
+  ]
+}

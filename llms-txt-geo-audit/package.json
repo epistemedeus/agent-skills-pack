@@ -1,0 +1,23 @@
+{
+  "name": "llms-txt-geo-audit",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Read-only GEO audit of /llms.txt, /robots.txt AI crawler access, /sitemap.xml, and homepage JSON-LD with a 0 to 100 score and PASS or FAIL verdict.",
+  "bin": {
+    "llms-txt-geo-audit": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT",
+  "files": [
+    "cli.mjs",
+    "lib.mjs",
+    "SKILL.md",
+    "README.md",
+    "clawhub.yaml"
+  ]
+}
