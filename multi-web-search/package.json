@@ -1,0 +1,23 @@
+{
+  "name": "multi-web-search",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-API-key multi-source public search across DuckDuckGo, Wikipedia, Hacker News, and GitHub, merged and deduplicated with source attribution.",
+  "bin": {
+    "multi-web-search": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT",
+  "files": [
+    "cli.mjs",
+    "lib.mjs",
+    "SKILL.md",
+    "README.md",
+    "clawhub.yaml"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "mcp-oauth-autofix",
+  "version": "1.0.0",
+  "description": "Generate drop-in RFC 9728 Protected Resource Metadata, RFC 8414 OAuth 2.1 authorization server metadata, exact WWW-Authenticate challenges, and FastMCP, Express, and Cloudflare Worker patches, and diagnose live MCP OAuth discovery with the exact fix.",
+  "type": "module",
+  "bin": {
+    "mcp-oauth-autofix": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT",
+  "files": [
+    "cli.mjs",
+    "lib.mjs",
+    "SKILL.md",
+    "README.md",
+    "clawhub.yaml"
+  ],
+  "keywords": [
+    "mcp",
+    "oauth",
+    "oauth2.1",
+    "rfc9728",
+    "rfc8414",
+    "pkce",
+    "dcr",
+    "fastmcp",
+    "express",
+    "cloudflare-workers",
+    "agent-skill"
+  ]
+}

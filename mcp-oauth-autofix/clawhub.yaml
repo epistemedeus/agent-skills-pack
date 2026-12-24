@@ -1,0 +1,21 @@
+name: mcp-oauth-autofix
+version: 1.0.0
+summary: Generate drop-in RFC 9728 Protected Resource Metadata, RFC 8414 OAuth 2.1 authorization server metadata with S256 PKCE and Dynamic Client Registration, exact WWW-Authenticate challenges, and ready-to-paste FastMCP, Express, and Cloudflare Worker patches, and diagnose a live MCP endpoint with the exact fix.
+entrypoint: cli.mjs
+skill: SKILL.md
+runtime: node>=22
+dependencies: []
+tags:
+  - mcp
+  - oauth
+  - oauth2.1
+  - rfc9728
+  - rfc8414
+  - protected-resource-metadata
+  - pkce
+  - dynamic-client-registration
+  - fastmcp
+  - express
+  - cloudflare-workers
+  - autofix
+license: MIT

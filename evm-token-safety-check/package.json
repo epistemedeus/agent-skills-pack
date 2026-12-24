@@ -1,0 +1,33 @@
+{
+  "name": "evm-token-safety-check",
+  "version": "1.0.0",
+  "description": "Read-only EVM token liquidity and contract sanity verifier using Base and Ethereum public JSON-RPC plus the DexScreener API.",
+  "type": "module",
+  "bin": {
+    "evm-token-safety-check": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT",
+  "keywords": [
+    "evm",
+    "base",
+    "ethereum",
+    "erc20",
+    "dexscreener",
+    "liquidity",
+    "token-safety",
+    "agent-skills"
+  ],
+  "files": [
+    "cli.mjs",
+    "lib.mjs",
+    "SKILL.md",
+    "README.md",
+    "clawhub.yaml"
+  ]
+}

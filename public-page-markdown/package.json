@@ -1,0 +1,23 @@
+{
+  "name": "public-page-markdown",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "SSRF-safe URL-to-Markdown fetcher for AI agents: clean HTML-to-Markdown conversion, native Markdown passthrough, and x402 HTTP 402 payment pointer extraction.",
+  "bin": {
+    "public-page-markdown": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT",
+  "files": [
+    "cli.mjs",
+    "lib.mjs",
+    "SKILL.md",
+    "README.md",
+    "clawhub.yaml"
+  ]
+}

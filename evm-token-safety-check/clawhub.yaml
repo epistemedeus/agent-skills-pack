@@ -1,0 +1,17 @@
+name: evm-token-safety-check
+version: 1.0.0
+summary: Read-only EVM token liquidity and contract sanity check combining Base and Ethereum public JSON-RPC with the DexScreener API before an agent swaps, prices, or accepts a token.
+entrypoint: cli.mjs
+skill: SKILL.md
+runtime: node>=22
+license: MIT
+dependencies: []
+tags:
+  - evm
+  - base
+  - ethereum
+  - erc20
+  - dexscreener
+  - liquidity
+  - token-safety
+  - agent-skills

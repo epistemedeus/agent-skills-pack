@@ -1,0 +1,17 @@
+name: multi-web-search
+version: 1.0.0
+summary: Zero-API-key multi-source public search across DuckDuckGo, Wikipedia, Hacker News, and GitHub. Queries the selected sources in parallel, unwraps DuckDuckGo redirect links, deduplicates normalized URLs, and returns merged results with source attribution as Markdown or structured JSON, plus a per-source status summary.
+entrypoint: cli.mjs
+skill: SKILL.md
+runtime: node>=22
+license: MIT
+dependencies: []
+tags:
+  - search
+  - web-search
+  - duckduckgo
+  - wikipedia
+  - hacker-news
+  - github
+  - research
+  - agent-skills

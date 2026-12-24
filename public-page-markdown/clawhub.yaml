@@ -1,0 +1,16 @@
+name: public-page-markdown
+version: 1.0.0
+summary: Fetches a public URL and returns clean Markdown for AI agents. Validates every URL and redirect hop with DNS resolution before connecting, allowing only public HTTP and HTTPS targets. Converts headings, links resolved to absolute URLs, code blocks, lists, and tables, and removes script, style, nav, footer, and noscript content. Passes native text/markdown responses through unchanged. When a page answers HTTP 402, extracts the x402 payment pointer with payTo, atomic USDC amount, network, bazaar discovery, and the card buy_url. Returns Markdown or JSON with exit code 0, 1, or 2.
+entrypoint: cli.mjs
+skill: SKILL.md
+runtime: node>=22
+license: MIT
+dependencies: []
+tags:
+  - markdown
+  - fetch
+  - html-to-markdown
+  - web-reader
+  - ssrf
+  - x402
+  - agent-skills

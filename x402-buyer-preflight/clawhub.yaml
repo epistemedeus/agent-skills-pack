@@ -1,0 +1,17 @@
+name: x402-buyer-preflight
+version: 1.0.0
+summary: Read-only buyer-side pre-spend gate for HTTP 402 x402 endpoints. Checks v1 JSON body and v2 PAYMENT-REQUIRED header parity on atomic USDC amount, payTo, Base USDC asset, and network, validates payTo and the facilitator, and compares the quote with the 1000 atomic USDC market benchmark and buyer spend caps. Returns SAFE_TO_PAY or DO_NOT_PAY.
+entrypoint: cli.mjs
+skill: SKILL.md
+runtime: node>=22
+license: MIT
+dependencies: []
+tags:
+  - x402
+  - http-402
+  - buyer
+  - preflight
+  - base
+  - usdc
+  - payments
+  - agent-skills
